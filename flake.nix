@@ -33,7 +33,7 @@
         plugin = goda-nix.lib.buildGodaPlugin pkgs {
           inherit version;
           src = ./.;
-          vendorHash = "sha256-dapV/rqJxAQ+xkvgBdXLwLwpCBP6XNiL5dVIyJFcSE8=";
+          vendorHash = "sha256-qlSUJEmFRO94YoZq/sviBjj2vWc5Khg5X/oHYRo+rAU=";
           postInstall = ''
             install -Dm444 ${dictionary} $out/share/goda-ks/migemo-compact-dict
           '';
